@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger helps the Alvarez family plan, track and understand every dollar of their household budget — income, spending by category, savings goals and money tips, all in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">$</span>
+      <span class="brand-name">HomeLedger</span>
+      <span class="brand-tag">Household Budget Planner</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/budget" data-nav="budget">Budget</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/tips" data-nav="tips">Money Tips</a>
+    </nav>
+    <div class="household-chip">
+      <span class="chip-label">Household</span>
+      <strong>The Alvarez Family</strong>
+      <span class="chip-sub">2 adults · 2 kids · November 2026</span>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>HomeLedger</strong> — a household budget planner built for the Alvarez family.
+    All figures are the family's real November 2026 budget, stored only in this browser.
+    Nothing leaves your device.</p>
+    <p class="footer-links">
+      <a href="#/">Dashboard</a> · <a href="#/budget">Budget</a> ·
+      <a href="#/transactions">Transactions</a> · <a href="#/goals">Goals</a> ·
+      <a href="#/tips">Money Tips</a>
+    </p>
+    <p class="footer-note">Made with the 50/30/20 rule in mind: needs, wants and savings, checked against real spending every month.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="format.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
